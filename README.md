@@ -13,8 +13,8 @@ No dependencies. Node 18+ only (uses built-in `fetch`).
 ## Usage
 
 ```bash
-npx ai-crawler-check example.com
-npx ai-crawler-check https://example.com --json
+npx github:Lesetton/ai-crawler-check example.com
+npx github:Lesetton/ai-crawler-check https://example.com --json
 ```
 
 A bare domain or a full URL both work.
@@ -28,7 +28,7 @@ A bare domain or a full URL both work.
 ## Sample output
 
 ```text
-$ npx ai-crawler-check example.com
+$ npx github:Lesetton/ai-crawler-check example.com
 AI crawler check: example.com
 
 robots.txt   not found (HTTP 404) - all bots allowed by default
