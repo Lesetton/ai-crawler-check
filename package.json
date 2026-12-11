@@ -1,0 +1,36 @@
+{
+  "name": "ai-crawler-check",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to check if a site is readable by AI search crawlers (OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot), plus llms.txt and JSON-LD.",
+  "type": "module",
+  "bin": {
+    "ai-crawler-check": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "seo",
+    "aeo",
+    "geo",
+    "robots-txt",
+    "llms-txt",
+    "ai-search",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "Citeium",
+  "homepage": "https://citeium.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lesetton/ai-crawler-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lesetton/ai-crawler-check/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
